@@ -65,3 +65,5 @@ The concepts behind this project (collaborative filtering and content-based filt
 ## License
 
 Code: MIT, see [LICENSE](LICENSE). MovieLens data is covered by its own terms.
+
+**This project was vibe-coded with Claude. Any conceptual creativity remains that of author.**
